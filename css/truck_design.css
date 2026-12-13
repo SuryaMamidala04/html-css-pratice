@@ -1,0 +1,161 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+#parent{
+    height: 100svh;
+    width: 100%;
+}
+#page1{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.clouds{
+    height: 10%;
+    width: 100%;
+    background-color: skyblue;
+}
+#cloud1{
+    height: 70%;
+    width: 6%;
+    background-color: white;
+    margin-top: 1.5%;
+    margin-left: 80%;
+    border-radius: 50%;
+}
+#cloud2{
+    height: 75%;
+    width: 7%;
+    background-color: white;
+    margin-left: 20%;
+    border-radius: 50%;
+}
+#cloud3{
+    height: 80%;
+    width: 8%;
+    background-color: white;
+    margin-left: 60%;
+    border-radius: 50%;
+}
+#vehicle{
+    height: 50%;
+    width: 100%;
+    background-color: skyblue;
+}
+#lorry{
+    height: 50%;
+    width: 25%;
+    margin-top: 12.2%;
+    margin-left: 15%;
+    display: flex;
+}
+#head{
+    height: 40%;
+    width: 25%;
+    position: relative;
+    top: 45%;
+    border-radius: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: yellow;
+}
+#in{
+    height: 50%;
+    width: 60%;
+    border-radius: 15%;
+    background-color: skyblue;
+}
+#back{
+    height: 60%;
+    width: 60%;
+    margin-left: 2%;
+    position: relative;
+    top: 25%;
+    display: flex;
+    flex-direction: column;
+}
+#body{
+    height: 70%;
+    width: 100%;
+    border-radius: 5px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 30PX;
+    letter-spacing: 10PX;
+    color: rgb(12, 12, 174);
+}
+.wheels{
+    height: 60%;
+    width: 100%;
+    position: absolute;
+    top: 88%;
+    display: flex;
+}
+.wheels1{
+    height: 60%;
+    width: 100%;
+    position: absolute;
+    top: 82%;
+    display: flex;
+}
+#w0{
+    height: 90%;
+    width: 45%;
+    background-color: black;
+    border-radius: 50%;
+    margin-left: 35%;
+}
+#w1{
+    height: 60%;
+    width: 18%;
+    background-color: black;
+    border-radius: 50%;
+    margin-left: 15%;
+}
+#w2{
+    height: 60%;
+    width: 18%;
+    background-color: black;
+    border-radius: 50%;
+    margin-left: 35%;
+}
+#sand{
+    width: 98%;
+    height: 30%;
+    margin-left: 1%;
+    display: flex;
+}
+#s1{
+    height: 100%;
+    width: 15%;
+    background-color: red;
+    border-top-left-radius: 50px;
+    background-image: url('../image/sand.jpg');
+    background-size: 100% 100%;
+}
+#s2{
+    height: 100%;
+    width: 70%;
+    background-color: green;
+    background-image: url('../image/sand.jpg');
+    background-size: 100% 100%;
+}
+#s3{
+    height: 100%;
+    width: 15%;
+    background-color: red;
+    background-image: url('../image/sand.jpg');
+    background-size: 100% 100%;
+    border-top-right-radius: 50px;
+}
+#road{
+    height: 19%;
+    width: 100%;
+    background-color: rgb(63, 61, 61);
+}

@@ -1,0 +1,337 @@
+    body {
+        padding: 0;
+        margin: 0;
+    }
+    .parent {
+        height: 100svh;
+        width: 100%;
+    }
+    .head {
+        height: 8%;
+        width: 99.9%;
+        background-color: rgb(56, 208, 225);
+        border: 1px solid rgb(56, 208, 225);
+    }
+    #icon {
+        font-size: 15px;
+        color: white;
+        margin-top: 1.5%;
+        margin-left: 4%;
+    }
+    #whats {
+        font-size: 15px;
+        color: white;
+        margin-top: 1.5%;
+    }
+    bru,
+    t0 {
+        font-size: 20px;
+        color: white;
+        margin-top: 1.5%;
+    }
+    ph {
+        font-size: 20px;
+        color: white;
+        float: right;
+        margin-right: 3%;
+        margin-top: 1%;
+    }
+    .head cl {
+        font-size: 20px;
+        color: white;
+        font-weight: bold;
+    }
+    .page1 {
+        height: 100%;
+        width: 100%;
+        background-image: url(../images/whipe.jpg);
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+    .menu {
+        height: 5%;
+        width: 100%;
+        position: relative;
+        top: 4%;
+    }
+    g {
+        margin-left: 3%;
+        font-size: 30px;
+        color: blue;
+    }
+    .mlink {
+        height: 100%;
+        width: 50%;
+        float: right;
+    }
+    .links {
+        text-decoration: none;
+        margin-left: 6%;
+        font-size: 25px;
+        color: white;
+    }
+    .a2 {
+        font-size: 20px;
+        margin-left: 6%;
+        text-decoration: none;
+        color: white;
+        border: 3px solid white;
+        border-radius: 20px;
+        padding: 1% 2% 1% 2%;
+    }
+    .herotxt {
+        font-size: 30px;
+        text-align: center;
+        margin-top: 10%;
+        color: white;
+    }
+    .herotxt k {
+        color: yellow;
+    }
+    .btns {
+        height: 60px;
+        width: 450px;
+        margin: auto;
+    }
+    .int {
+        float: left;
+        color: white;
+        border: 3px solid white;
+        text-align: center;
+        padding: 2% 3% 2% 3%;
+        border-radius: 30px;
+        background-color: rgb(0, 102, 255);
+    }
+    .exp {
+        float: right;
+        border: 3px solid white;
+        text-align: center;
+        color: white;
+        padding: 2% 3% 2% 3%;
+        border-radius: 30px;
+    }
+    .page2 {
+        height: 90%;
+        width: 100%;
+        background-color: white;
+    }
+    .page2 .text h1 {
+        margin: 0;
+        font-size: 50px;
+    }
+    .page2 .text {
+        height: 80%;
+        width: 50%;
+        margin-left: 5%;
+        margin-top: 10%;
+        float: left;
+    }
+    .page2 .text bl {
+        color: rgb(89, 172, 221);
+    }
+    .page2 p {
+        font-size: 18px;
+        line-height: 5px;
+    }
+    .page2 .img1 {
+        height: 80%;
+        width: 40%;
+        float: right;
+        margin-top: 6%;
+        margin-right: 5%;
+        position: relative;
+    }
+    .page2 .help {
+        height: 40%;
+        width: 40%;
+        background-color: rgb(89, 172, 221);
+        position: absolute;
+        bottom: 0px;
+        right: 0px;
+    }
+    .help h2 {
+        margin-left: 20%;
+        color: white;
+        text-align: justify;
+        line-height: 8px;
+    }
+    .help i {
+        color: white;
+        margin-left: 20%;
+    }
+    .help c {
+        color: white;
+    }
+    .page3 {
+        height: 100%;
+        width: 99.9%;
+        background-color: rgb(184, 214, 240);
+        border: 1px solid aliceblue;
+    }
+    #p2h {
+        margin-left: 8%;
+        margin-top: 4%;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 40px;
+        font-weight: 800;
+        margin-bottom: 1%;
+    }
+    .offers {
+        height: 70%;
+        width: 84%;
+        margin-left: 8%;
+    }
+    .oleft {
+        height: 100%;
+        width: 50%;
+        float: left;
+    }
+    .office {
+        height: 45%;
+        width: 95%;
+        background-color: white;
+    }
+    .car {
+        height: 45%;
+        width: 95%;
+        background-color: white;
+        position: relative;
+        top: 10%;
+
+    }
+    .oright {
+        height: 100%;
+        width: 50%;
+        float: right;
+    }
+    .kitchen {
+        height: 45%;
+        width: 95%;
+        background-color: white;
+        position: relative;
+        left: 5%;
+    }
+    .factory {
+        height: 45%;
+        width: 95%;
+        background-color: white;
+        position: relative;
+        top: 10%;
+        left: 5%;
+    }
+    .offerimg {
+        height: 75%;
+        width: 35%;
+        margin-left: 5%;
+        margin-top: 5%;
+        float: left;
+    }
+    .mat {
+        height: 100%;
+        width: 60%;
+        float: right;
+    }
+    t {
+        float: left;
+        margin-left: 5%;
+        margin-top: 7%;
+        color: blue;
+        font-size: 30px;
+    }
+    t1 {
+        margin-left: 5%;
+        font-size: 18px;
+        float: left;
+        color: rgb(85, 85, 133);
+    }
+     .offerbt {
+        float: right;
+        margin-top: 10%;
+        height: 20%;
+        width: 50%;
+        margin-right: 10%;
+        border-radius: 30px;
+        font-size: 18px;
+        color: white;
+        background-color: rgb(100, 100, 244);
+        border: none;
+    } 
+    .fotter {
+        height: 70%;
+        width: 100%;
+        background-color: rgb(195, 192, 192);
+    }
+    #fmenu {
+        height: 20%;
+        width: 100%;
+    }
+    .flink {
+        position: relative;
+        bottom: 40%;
+        margin-right: 3%;
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+    }
+    #fblocks {
+        height: 50%;
+        width: 100%;
+    }
+    .f1 {
+        height: 100%;
+        width: 24%;
+        float: left;
+    }
+    .f2 {
+        height: 100%;
+        width: 24%;
+        float: left;
+    }
+    .f3 {
+        height: 100%;
+        width: 28%;
+        float: left;
+    }
+    .f4 {
+        height: 100%;
+        width: 24%;
+        float: right;
+    }
+    t5 {
+        color: white;
+        font-size: 30px;
+        margin-left: 15%;
+    }
+    li {
+        color: white;
+        font-size: 20px;
+        margin-left: 10%;
+        line-height: 35px;
+    }
+    #ofinfo {
+        margin-left: 15%;
+        color: white;
+        line-height: 35px;
+    }
+    t6 {
+        color: white;
+        font-size: 20px;
+        line-height: 35px;
+    }    
+    t7 {
+        margin-left: 15%;
+        font-size: 20px;
+        line-height: 35px;
+        color: white;
+    }
+    t8 {
+        margin-left: 15%;
+        font-size: 20px;
+        line-height: 35px;
+        color: white;
+        font-weight: 800;
+    }
+#copy{
+   border: 1px solid gray;
+   padding: 20px;
+}

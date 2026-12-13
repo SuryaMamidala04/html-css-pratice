@@ -1,0 +1,157 @@
+body{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+.parent{
+    width: 100%;
+    height: 100svh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.clouds{
+    width: 100%;
+    height: 15%;
+    display: flex;
+    position: relative;
+    top: 0;
+  }
+  .clouds>div{
+    width: 15%;
+    height: 100%;
+    margin-left: -2%;
+    background-color: #3db4fe;
+    border-bottom-right-radius: 90px;
+    border-bottom-left-radius: 90px;
+  }
+  
+  .clouds>.large{
+    height: 120%;
+    width: 16%;
+  }
+  .clouds>.xlarge{
+    height: 140%;
+    width: 18%;
+  }
+.clouds>.sun{
+    width: 12%;
+    height: 140%;
+    background-color: #fcb40c;
+    position: absolute;
+    left: 60%;
+    top: 50%;
+    border-radius: 100%;
+    box-shadow: 0px 0px 20px 10px #eaa66f;
+}
+.road{
+    width: 102%;
+    height: 30%;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    position: relative;
+    bottom: 0;
+}
+.road>.lines{
+    width: 8%;
+    height: 10%;
+    background-color: white;
+    margin-bottom: 4%;
+}
+.car{
+    height: 100%;
+    width: 40%;
+    position: absolute;
+    top: -30%;
+    left: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* .car>.head{
+    width: 50%;
+    height: 30%;
+    background-color: #BC2900;
+} */
+.car>.body{
+    width: 100%;
+    height: 70%;
+    background-color: gold;
+    display: flex;
+    flex-direction: column;
+}
+#top{
+    height: 35%;
+    width: 100%;
+    display: flex;
+}
+#glass{
+    height: 100%;
+    width: 95%;
+    background-color: aqua;
+    border: 3px solid gold;
+    display: flex;
+}
+.seat{
+    height: 100%;
+    width: 10%;
+    border-right: 5px solid black;
+    border-bottom: 5px solid black;
+}
+
+.front{
+    width: 5%;
+    height: 250%;
+}
+#fg{
+    width: 100%;
+    height: 60%;
+    background-color: aliceblue;
+    border-right: 3px solid black;
+    border-top: 3px solid black;
+}
+.light1{
+    height: 10%;
+    width: 100%;
+    margin-top: 60%;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    background-color: white;
+}
+.light2{
+    height: 10%;
+    width: 100%;
+    margin-top: 10%;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    background-color: white;
+}
+
+#name{
+    height: 35%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(9, 88, 9);
+    font-size: 30px;
+}
+.car>.wheels{
+    width: 100%;
+    height: 35%;
+    position: absolute;
+    top: 50%;
+    display: flex;
+    justify-content: space-around;
+}
+.car>.wheels>div{
+    width:17%;
+    height: 110%;
+    background-color: #4D4439;
+    border: 3px solid whitesmoke;
+    border-radius: 100%;
+}

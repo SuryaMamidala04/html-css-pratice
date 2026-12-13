@@ -1,0 +1,106 @@
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .parent {
+        height: 100svh;
+        width: 100%;
+    }
+
+    .head {
+        height: 10%;
+        width: 99.9%;
+        background-color: rgb(10, 45, 101);
+        border: 1px solid rgb(10, 45, 101);
+    }
+
+    .link {
+        margin-top: 1.5%;
+    }
+
+    .a1 {
+        margin-left: 30%;
+        font-size: larger;
+        text-decoration: none;
+        color: white;
+    }
+
+    a:hover {
+        color: red;
+    }
+
+    #home {
+        height: 100%;
+        width: 100%;
+        background-image: url('../images/university.jpg');
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+
+    .p0{
+        text-align: center;
+        margin-top: 0;
+        font-size: 50px;
+        text-decoration: underline;
+        color: rgb(190, 13, 43);
+    }
+
+    #about {
+        height: 90%;
+        width: 100%;
+        background-color: aliceblue;
+    }
+
+    .image {
+        height: 80%;
+        width: 50%;
+        float: left;
+    }
+
+    img {
+        height: 60%;
+        width: 90%;
+        margin-top: 5%;
+        margin-left: 5%;
+    }
+
+    .para {
+        height: 80%;
+        width: 50%;
+        float: right;
+    }
+    t{
+        margin-left: 10%;
+        font-size: 40px;
+        color: rgb(10, 45, 101);
+    }
+    .p1{
+        text-align: justify;
+        font-size: 20px;
+        line-height: 30px;
+        margin-left: 10%;
+        margin-right: 10%;
+    }
+    .b1{
+        width: 40%;
+        height: 35px;
+        border-radius: 10px;
+        border:1px solid rgb(163, 204, 240);
+        padding-top: 15px;
+        background-color: aqua;
+    }
+    .b1v{
+        font-size: 20px;
+        text-decoration: none;
+    }
+    .b1:hover{
+        background-color: rgb(203, 27, 27);
+        color: white;
+        text-decoration: underline;
+    }
+    .b1v:hover{
+        color: white;
+    }
+

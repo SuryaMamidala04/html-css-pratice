@@ -1,0 +1,274 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.parent{
+    height: 100svh;
+    width: 99.9%;
+    background-color: rgb(227, 238, 247);
+    border: 1px solid rgb(227, 238, 247);
+}
+.head{
+    height: 6%;
+    width: 100%;
+    background-color: white;
+    margin-top: 1%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.button1{
+    height: 80%;
+    width: 6%;
+    margin-right: 1%;
+    background-color: rgb(107, 205, 9);
+    color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.button2{
+    height: 80%;
+    width: 6%;
+    margin-right: 1%;
+    background-color: rgb(98, 205, 228);
+    color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.button3{
+    height: 80%;
+    width: 6%;
+    margin-right: 1%;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.button3 select{
+    background-color: red;
+    color: white;
+    border: none;
+    font-size: 15px;
+}
+.body{
+    height: 94%;
+    width: 100%;
+    /* background-color: aqua;
+    opacity: o.5; */
+    display: flex;
+}
+.profile{
+    height: 70%;
+    width: 20%;
+    background-color: white;
+    margin-left: 3%;
+    margin-top: 1.5%;
+    box-shadow: 0px 0px 6px 1px gray;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+#self{
+    height: 40%;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: center;
+}
+.pic{
+    height: 40%;
+    width: 28%;
+    border-radius: 50%;
+    border: 4px solid rgb(104, 104, 254);
+    margin-top: 6%;
+    background-image: url('../image/m3.png');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.profile h2{
+    margin-top: 1%;
+    margin-bottom: 0;
+}
+.p1{
+    margin-top: 2%;
+    margin-bottom: 0;
+}
+#buttons{
+    height: 8%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.profile #input1{
+    height: 70%;
+    width: 20%;
+    background-color: rgb(104, 104, 254);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    margin-right: 2%;
+    display: block;
+}
+.profile #input2{
+    height: 70%;
+    width: 25%;
+    background-color: white;
+    border:1px solid rgb(104, 104, 254);
+    border-radius: 5px;
+    color: rgb(104, 104, 254);
+    display: block;
+}
+#icons{
+    height: 52%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+hr{
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 0%;
+    color: aqua;
+}
+.ic{
+    height: 11%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ic i{  
+    /* margin-left: 5%; */
+    font-size: large;
+}
+t1{
+    margin-left: 10%;
+    font-weight: 600;
+    /* margin-right: 20%; */
+}
+t{
+    margin-right: 10%;
+}
+.detail{
+    height: 94.5%;
+    width: 73%;
+    background-color: rgb(227, 238, 247);
+    margin-left: 2%;
+    margin-right: 2%;
+    margin-top: 1.5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+#details{
+    height: 45%;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0px 0px 6px 1px gray;
+    margin-bottom: 2%; 
+    display: flex;
+}
+#project{
+    height: 45%;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0px 0px 6px 1px gray;
+} 
+#label{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+label{
+    margin-left: 15%;
+    margin-top: 0%;
+}
+#values{
+    height: 100%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+#values .val{
+    height: 9%;
+    width: 95%;
+}
+.save{
+    height: 10%;
+    width: 13%;
+    color: white;
+    background-color: rgb(104, 104, 254);
+    border: none;
+    border-radius: 5px;
+}
+#project{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+#project h2{
+    margin-left: 3%;
+    margin-top: 0%;
+    margin-bottom: 0%;
+}
+t2{
+    margin-left: 3%;
+}
+.status{
+    height: 1.5%;
+    width: 93%;
+    border-radius: 15px;
+    margin-left: 3%;
+    background-color: rgb(209, 206, 206);
+}
+#st1{
+    height: 100%;
+    width: 90%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    background-color: blue;
+}
+#st2{
+    height: 100%;
+    width: 85%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    background-color: red;
+}
+#st3{
+    height: 100%;
+    width: 93%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    background-color: green;
+}
+#st4{
+    height: 100%;
+    width: 76%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    background-color: yellow;
+}
+#st5{
+    height: 100%;
+    width: 81%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    
+    background-color: rgb(21, 167, 116);
+}

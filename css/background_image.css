@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.d{
+    height: 100svh;
+    width: 100%;
+}
+.navbar{
+    height: 10%;
+    width: 100%;
+    padding-top: 1%;
+    background-color: white;
+}
+.d1{
+    height: 10%;
+    width: 30%;
+    float: left;
+    margin-left: 1%;
+}
+.d2{
+    height: 10%;
+    width: 70%;
+    float: right;
+}
+.a2{
+    color: rgb(100, 96, 96);
+    margin-top: 3%;
+    margin-left: 2%;
+    margin-right: 6%;
+    float: right;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+.a2:hover{
+    color: green;
+    text-decoration: underline;
+}
+.body{
+    height: 90%;
+    width: 100%;
+    background-image: url('../images/home.png');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+   
+}
+.a1{
+    float: left;
+}    
