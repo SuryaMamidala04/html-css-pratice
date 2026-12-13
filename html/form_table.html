@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>form_table</title>
+    <style>
+        td{
+            background-color: rgb(10, 170, 250);
+        }
+    </style>
+</head>
+
+<body>
+    <br><br>
+    <center>
+        <table border="1" style="border-bottom-color: black; border-right-color: black;" height="500px" width="700px" cellspacing="3px">
+            <form>
+                <tr style="background-color:yellow; color: red;">
+                    <th colspan="6">User Form</th>
+                </tr>
+                <tr>
+                    <td colspan="2" style="width: 200px;"><label style="margin-left: 10px;">Enter name</label></td>
+                    <td colspan="4"><input type="text" style="background-color: aquamarine; border: 0cap; width: 420px; margin-left: 15px; margin-right: 15px;"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="width: 250px;"><label style="margin-left: 10px;">Enter Password</label></td>
+                    <td colspan="4"><input type="text" style="background-color: aquamarine; border: 0cap;  width: 420px; margin-left: 15px; margin-right: 15px;"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="width: 250px;"><label style="margin-left: 10px;">Enter Address</label></td>
+                    <td colspan="4"><textarea style="background-color: aquamarine; border: 0cap;  width: 420px; margin-left: 15px; margin-right: 15px;"></textarea></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="width: 250px;"><label style="margin-left: 15px;">Select Game</label></td>
+                    <td colspan="4">
+                        <input type="checkbox" style="margin-left: 15px;">Hockey <br>
+                        <input type="checkbox" style="margin-left: 15px;">Football <br>
+                        <input type="checkbox" style="margin-left: 15px;">Badminton <br>
+                        <input type="checkbox" style="margin-left: 15px;">Cricket <br>
+                        <input type="checkbox" style="margin-left: 15px;">Volleyball <br>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="width: 250px;"><label style="margin-left: 15px;">Gender</label></td>
+                    <td colspan="4">
+                        <input type="radio" name="gender" value="Male" style="margin-left: 15px;">Male
+                        <input type="radio" name="gender" value="Female">Female
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="width: 250px;"><label style="margin-left: 15px;">Select ur age</label></td>
+                    <td colspan="4"> <select style="background-color: aquamarine; border: 0cap;  width: 420px; margin-left: 15px; margin-right: 15px;">
+                                      <option>select</option>
+                                      <option>18</option>
+                                      <option>19</option>
+                                      <option>20</option>
+                                      </select> 
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="6" style="text-align: center;"><input type="file"  style="background-color: aquamarine; border: 0cap;"></td>
+                </tr>
+                <tr>
+                    <td colspan="6"><input type="button" value="Click me" style="background-color: aquamarine; width: 200px; border: 0cap; margin-left: 30px;">
+                                    <input type="button" value="Reset" style="background-color: aquamarine; width: 200px; border: 0cap;">
+                                    <input type="button" value="Submit Form" style="background-color: aquamarine; width: 200px; border: 0cap; margin-right: 30px;"></td>
+                </tr>
+            </form>
+        </table>
+    </center>
+</body>
+
+</html>

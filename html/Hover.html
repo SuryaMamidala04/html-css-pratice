@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hover</title>
+</head>
+<style>
+    .main{
+        height: 100svh;
+        width: 100%;
+    }
+    .left {
+        height: 100svh;
+        width: 60%;
+        float: left;
+    }
+
+    .parent {
+        height: 500px;
+        width: 800px;
+        margin-top: 50px;
+        border: 5px solid black;
+        background-color: red;
+    }
+
+    .child {
+        height: 60px;
+        width: 250px;
+        border-radius: 50px;
+        background-color: yellow;
+        font-size: 30px;
+        margin-top: 25%;
+        text-align: center;
+        padding-top : 20px;
+    }
+
+    .parent:hover {
+        background-color: blue;
+    }
+
+    .parent:hover .child {
+        background-color: violet;
+        color: white;
+    }
+
+    .parent:hover .child:hover {
+        background-color: aqua;
+        color: gold;
+    }
+
+    .parent:has(.child:hover) {
+        background-color: green;
+    }
+
+    .right {
+        height: 100px;
+        width: 100px;
+        background-color: red;
+        float: right;
+        margin-top: 20%;
+        margin-right: 5%;
+    }
+    .main:has(.right:hover) .parent {
+        background-color: black;
+        height: 600px;
+        width: 900px;
+    }
+    .main:has(.right:hover) .child {
+        background-color: gray;
+        color: fuchsia;
+    }
+</style>
+
+<body>
+    <div class="main">
+        <center><h1>Parent and child hover</h1></center>
+        <div class="left">
+            <div class="parent">
+                <center>
+                    <h1>Parent</h1>
+                    <div class="child">CLICK ME</div>
+                </center>
+            </div>
+        </div>
+        <div class="right"><h1>Child</h1></div>
+    </div>
+</body>
+
+</html>

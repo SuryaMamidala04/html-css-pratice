@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form</title>
+    </head>
+    <style>
+        body{
+            background-image: url('../images/form.jpeg');
+            background-repeat: no-repeat;
+            background-size: 1550px 800px;
+            padding-top: 150px;
+        }
+        .div1{
+            height: 400px;
+            width: 400px;
+            background-color: rgb(0, 255, 255,0.7);
+            color: red;
+            font-size: large;
+            padding-top: 20px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+        .form{
+            padding: 20px;
+        }
+        #submit{
+            background-color: rgb(233, 83, 230);
+            color: rgb(43, 0, 255);
+            font-size: large;
+            font-weight: 600;
+            border-radius: 10px;
+            padding: 8px;
+        }
+    </style>
+    <body>
+        
+        <center>
+            <div class="div1">
+            
+                <h2>FORM</h2>
+            <form class="form">
+                <label for="name">Name</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+                <input type="text" id="name"><br><br>
+                <label for="email">Email</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="email" id="email"><br><br>
+                <label for="pass">Password</label>&nbsp;&nbsp;
+                <input type="password" id="pass"><br><br>
+                <label for="phone">Phone</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="number" id="phone"><br><br>
+                <label for="gender">Gender</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="radio" name="gender" id="gender">Male
+                <input type="radio" name="gender" id="gender">Female
+                <br><br><br>
+                <input id="submit" type="submit" value="SUBMIT">
+            </form>
+        </div>
+        </center>
+    </body>
+</html>
