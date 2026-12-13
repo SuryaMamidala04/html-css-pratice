@@ -1,17 +1,16 @@
 # HTML & CSS Practice Repository
 
-A collection of hands-on exercises and mini-layouts built while practicing core HTML5 structure and modern CSS styling.
+A structured collection of hands-on exercises, UI components, and mini-layouts created while practicing semantic HTML5 markup and modern CSS styling.
 
-## 📁 Folder Structure
+## Overview
 
-| Folder | Topic / Concept Practiced |
-| :--- | :--- |
-| `/01-basic-tags` | Semantic HTML, headings, lists, and forms |
-| `/02-box-model` | Margin, padding, borders, and sizing |
-| `/03-flexbox-layout` | Navigation bars, alignment, and flexible cards |
-| `/04-css-grid` | Multi-column page layouts and responsive grids |
+This repository serves as a workspace for building front-end fundamentals from scratch without external frameworks. Each exercise focuses on translating core web design concepts—such as page structure, typography, box model spacing, Flexbox/Grid layouts, and responsive styling—into clean, standalone pages.
 
-## 🛠️ Technologies Used
+## Repository Structure
 
-- **HTML5** (Semantic markup, forms, media)
-- **CSS3** (Flexbox, Grid, positioning, transitions, media queries)
+```text
+html-css-pratice/
+├── css/        # External stylesheets linked to practice exercises
+├── html/       # Individual HTML5 practice pages and layout drills
+├── images/     # Local image assets used across different pages
+└── README.md   # Project documentation and usage guide
